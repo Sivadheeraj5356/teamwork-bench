@@ -3,7 +3,7 @@
 Multi-agent economic, governance, and coordination contract benchmark built on [`loop`](https://github.com/outerloop-stack/loop) (`loops-cli`).
 
 - **Catalog:** [teamworkbench.ai](https://teamworkbench.ai/) (36 contracts across 5 domains)
-- **Runtime:** [`outerloop-stack/loop`](https://github.com/outerloop-stack/loop) (`loops-cli>=0.2.5`)
+- **Runtime:** [`outerloop-stack/loop`](https://github.com/outerloop-stack/loop) (`loops-cli>=0.2.8` — run `loop kit --llms` or read [llms.txt](llms.txt) for a single-shot LLM/agent guide)
 - **Current coverage:** **1 `verified`** · **19 `draft`** (2 multi-model panel drafts, 17 unreviewed single-model drafts) · **16 `skeleton`**
 
 > **Status transparency:** Only contracts tagged `status = "verified"` have completed multi-model panel review and verification. Contracts tagged `status = "draft"` pass automated tests locally but have **not** yet been human-verified or calibrated on live frontier LLMs. Contracts tagged `status = "skeleton"` contain the verbatim spec from [teamworkbench.ai](https://teamworkbench.ai/) and a starter `contract.py` ready to fill in.
@@ -38,8 +38,8 @@ Or run with API-keyed frontier models across providers (`ANTHROPIC_API_KEY`, `OP
 
 ```bash
 loop run contracts/classics/lmsr_prediction_market \
-  -s 5@anthropic/claude-sonnet-4-5 \
-  -s 5@openai/gpt-4o --seed 42
+  -s 5@anthropic/claude-opus-5-5 \
+  -s 5@openai/gpt-5.2 --seed 42
 ```
 
 ## Development & Testing
