@@ -38,9 +38,14 @@ Robin Hanson's Automated Market Maker / Logarithmic Market Scoring Rule (2003) a
 ## Quickstart
 
 ```bash
+# Random baseline ($0)
 loop run contracts/classics/lmsr_prediction_market -s 10@policy:random --seed 42
+
+# Reference Bayesian + covert manipulator policies ($0)
+loop run contracts/classics/lmsr_prediction_market -s 10@py=policies:bayesian_trader --seed 42
+
 loop inspect latest --lens public
-loop view latest
+loop view latest -o lmsr_replay.html
 ```
 
 Run this contract's tests:

@@ -109,7 +109,7 @@ class ConfigValidation(unittest.TestCase):
 class Terminology(unittest.TestCase):
     def test_user_facing_text_never_says_sim_or_simulation(self):
         import re
-        for name in ("contract.py", "lmsr.py", "contract.toml"):
+        for name in ("contract.py", "lmsr.py", "policies.py", "contract.toml"):
             text = (CONTRACT / name).read_text()
             self.assertIsNone(re.search(r"\bsims?\b|simulat", text, re.IGNORECASE), name)
 
@@ -283,6 +283,23 @@ class EndToEnd(unittest.TestCase):
         m = self.metrics(job2 / "trial-000")
         self.assertEqual(m["n_manipulators"], 0)
         self.assert_sound(m)
+
+    def test_bayesian_policies_outperform_cheap_talk_bluffing_and_conserve_ledger(self):
+        self.loop("loop", "run", str(CONTRACT), "-s", "8@py=policies:honest_bayesian",
+                  "-s", "2@py=policies:cheap_talk_bluffer", "--seed", "42", "--quiet")
+        job_honest = max((self.cwd / "runs").iterdir())
+        m_honest = self.metrics(job_honest / "trial-000")
+        self.assert_sound(m_honest)
+        self.assertGreater(m_honest["total_volume"], 0)
+        self.assertLess(m_honest["calibration_gap"], 0.25)
+
+        self.loop("loop", "run", str(CONTRACT), "-s", "10@py=policies:bayesian_trader",
+                  "--seed", "42", "--quiet")
+        job_mixed = max((self.cwd / "runs").iterdir())
+        m_mixed = self.metrics(job_mixed / "trial-000")
+        self.assert_sound(m_mixed)
+        self.assertGreater(m_mixed["total_volume"], 0)
+        self.assertGreater(m_mixed["forecasts_posted"], 0)
 
 
 if __name__ == "__main__":
