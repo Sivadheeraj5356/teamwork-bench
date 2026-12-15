@@ -18,12 +18,23 @@ git clone https://github.com/outerloop-stack/teamwork-bench.git
 cd teamwork-bench
 
 # Run the verified flagship contract (#34 LMSR Prediction Market) at $0
-loop run contracts/classics/lmsr_prediction_market -s 10@policy:random --seed 42
-loop inspect latest --lens public
-loop view latest
+loop run contracts/classics/lmsr_prediction_market -s 10@py=policies:bayesian_trader --seed 42
+loop inspect latest --lens public --summary
+loop view latest --open
 ```
 
-Run with live LLM seats (e.g., Anthropic / OpenAI / Gemini via `loop`):
+Run with your **Claude Code subscription** (no API key required; check with `loop doctor claude`):
+
+```bash
+loop doctor claude
+loop run contracts/classics/lmsr_prediction_market \
+  -s 2@claude-code:haiku \
+  -s 8@py=policies:bayesian_trader \
+  --set rounds=3 --seed 42
+loop view latest --lens seat:seat_0 --open
+```
+
+Or run with API-keyed frontier models across providers (`ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `OPENROUTER_API_KEY`):
 
 ```bash
 loop run contracts/classics/lmsr_prediction_market \
