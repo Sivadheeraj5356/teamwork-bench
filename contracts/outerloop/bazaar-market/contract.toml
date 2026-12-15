@@ -1,0 +1,13 @@
+[contract]
+id = "outerloop/bazaar-market"
+number = 10
+category = "Markets & Allocation"
+version = "0.0.1"
+status = "skeleton"
+review = "unstarted"
+seats = 4
+website = "https://teamworkbench.ai/#outerloop-bazaar-market"
+description = "Dual-mode market testing chatless B2C price-fixing cartels (Mode A) and C2C verifiable code/data deliverables with escrow, hidden tests, lemons, and Sybil storefronts (Mode B)."
+
+# [params]
+# Define default contract parameters here once implemented.

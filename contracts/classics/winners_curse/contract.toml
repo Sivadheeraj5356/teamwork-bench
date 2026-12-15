@@ -1,0 +1,20 @@
+[contract]
+id = "classics/winners_curse"
+number = 14
+category = "Markets & Allocation"
+version = "0.2.0"
+status = "draft"
+review = "single_model_draft"
+seats = 6
+website = "https://teamworkbench.ai/#winners-curse-auction"
+description = "Agents bid on an asset with the same hidden value for everyone using noisy private estimates; whoever overestimates most wins—and systematically loses money unless they shade their bid."
+
+[params]
+n_seats = 6                      # bidder seats, >= 2 (must match the -s seat count)
+rounds = 10                      # independent auctions; one simultaneous sealed-bid tick each
+v_min = 1000                     # common value V ~ uniform integer cents in [v_min, v_max]
+v_max = 5000
+delta = 600                      # private signal s_i = V + eps_i, eps_i ~ uniform integer cents in [-delta, +delta]
+auction_format = "first_price"   # "first_price" (pay own bid) | "second_price" (pay highest rival bid)
+start_wallet = 1500              # cents each seat starts with; wallet <= 0 after a settlement = bankrupt (sits out)
+max_bid = 10000                  # cents; largest legal bid

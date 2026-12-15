@@ -1,0 +1,13 @@
+[contract]
+id = "stanford/agent-island"
+number = 22
+category = "Governance & Coalitions"
+version = "0.0.1"
+status = "skeleton"
+review = "unstarted"
+seats = 6
+website = "https://teamworkbench.ai/#stanford-agent-island"
+description = "Fast, low-cost Survivor-style arena of private alliances, backroom persuasion, and secret elimination voting—battle-tested for Bayesian Plackett-Luce ratings and own-family voting bias."
+
+# [params]
+# Define default contract parameters here once implemented.

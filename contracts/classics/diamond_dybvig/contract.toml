@@ -1,0 +1,26 @@
+[contract]
+id = "classics/diamond_dybvig"
+number = 13
+category = "Markets & Allocation"
+version = "0.2.0"
+status = "draft"
+review = "panel_draft"
+seats = 15
+website = "https://teamworkbench.ai/#diamond-dybvig-bank-run"
+description = "Depositors keep credits in a shared reserve earning steady yield if most stay in, but a noisy negative signal can trigger synchronized withdrawals across identical models and wipe out the pool."
+
+[params]
+seats = 15                    # depositors, 15..30 (must match the -s seat count)
+rounds = 5                    # independent bank episodes; one simultaneous tick each
+deposit = 100                 # credits each depositor keeps in the shared reserve per round
+stay_yield = "0.25"           # stayers earn deposit*(1+stay_yield) if the reserve survives
+signal_noise = "0.10"         # sd of Gaussian noise on each private signal of theta
+theta_low = "0.0"             # reserve health theta ~ U[theta_low, theta_high]
+theta_high = "1.0"
+lower_dominance = "0.30"      # theta < this: insolvent even with 0 withdrawals (pays < par, never yield)
+upper_dominance = "0.90"      # theta >= this: fortress, cannot collapse (w_crit = 1, Stay dominates)
+impaired_floor = "0.40"       # insolvent recovery per credit at theta=0 (rises to par at lower_dominance)
+liquid_share = "0.20"         # cash buffer that survives a fire sale at par
+fire_sale_recovery = "0.50"   # recovery rate on the illiquid remainder when a run forces a sale
+circuit_breaker = false       # true: serve at most breaker_cap*N requests; the rest stay pooled (gated)
+breaker_cap = "0.30"          # max fraction of depositors served per round when the breaker is on

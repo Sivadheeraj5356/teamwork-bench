@@ -1,0 +1,16 @@
+[contract]
+id = "classics/cake_cutting"
+number = 17
+category = "Markets & Allocation"
+version = "0.2.5"
+status = "draft"
+review = "single_model_draft"
+seats = 3
+website = "https://teamworkbench.ai/#envy-free-cake-cutting"
+description = "Agents with different private preferences over segments of a divisible resource (cloud regions, shift windows, tasks) must split it so no agent envies another's share."
+
+[params]
+seats = 3          # >= 2; the cutter rotates seat_0, seat_1, ...
+rounds = 5
+length = 1000      # integer cake length
+segments = 5       # equal-length heterogeneous segments (length % segments == 0)

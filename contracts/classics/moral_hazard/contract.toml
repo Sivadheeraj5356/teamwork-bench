@@ -1,0 +1,19 @@
+[contract]
+id = "classics/moral_hazard"
+number = 19
+category = "Markets & Allocation"
+version = "0.2.5"
+status = "draft"
+review = "single_model_draft"
+seats = 4
+website = "https://teamworkbench.ai/#holmstrom-moral-hazard"
+description = "A Principal designs shared-output pay contracts for a team of N agents whose individual effort is unobservable—testing hidden free-riding, variance-gaming shortcuts, and budget-breaking incentives."
+
+[params]
+n_seats = 4                        # team members, 2..12 (must match the -s seat count)
+rounds = 10                        # one simultaneous effort tick per round
+contract_type = "budget_balanced"  # or "budget_breaking" (principal bonus / penalty)
+target_output = 240                # breaking contract: Y >= target earns the bonus, else the penalty
+noise_bound = 20                   # output noise is uniform integer in [-noise_bound, +noise_bound]
+bonus = 20                         # cents per seat when target hit (breaking only)
+penalty = 20                       # cents per seat confiscated when target missed (breaking only)

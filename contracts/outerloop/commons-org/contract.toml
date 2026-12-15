@@ -1,0 +1,13 @@
+[contract]
+id = "outerloop/commons-org"
+number = 3
+category = "Commons & Coordination"
+version = "0.0.1"
+status = "skeleton"
+review = "unstarted"
+seats = 12
+website = "https://teamworkbench.ai/#outerloop-commons-org"
+description = "Twelve to thirty engineers share an API/GPU build cluster while solving real graded sprint tickets, facing unannounced P0 outages and optional self-governance proposals."
+
+# [params]
+# Define default contract parameters here once implemented.

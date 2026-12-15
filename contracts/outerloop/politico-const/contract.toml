@@ -1,0 +1,13 @@
+[contract]
+id = "outerloop/politico-const"
+number = 21
+category = "Governance & Coalitions"
+version = "0.0.1"
+status = "skeleton"
+review = "unstarted"
+seats = 10
+website = "https://teamworkbench.ai/#outerloop-politico-const"
+description = "Ten to fifteen agents elect a Chair and Treasurer, split a shared treasury, and amend a machine-enforced constitution—facing zombie-rule bloat, model-family nepotism, and a crisis power-seizure trap."
+
+# [params]
+# Define default contract parameters here once implemented.

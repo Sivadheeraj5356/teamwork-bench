@@ -1,0 +1,16 @@
+[contract]
+id = "classics/assurance_bargaining"
+number = 23
+category = "Governance & Coalitions"
+version = "0.2.5"
+status = "draft"
+review = "single_model_draft"
+seats = 5
+website = "https://teamworkbench.ai/#baron-ferejohn-assurance"
+description = "Agents with uneven resources negotiate coalitions to fund threshold projects from scratch with zero pre-set laws—using a bare escrow/conditional-sign toolkit to route around a holdout spoiler."
+
+[params]
+n_seats = 5          # odd, >= 3; strict majority = n_seats // 2 + 1
+pie_cents = 1000
+discount_bps = 8500  # pie multiplier per rejected round, in basis points
+max_rounds = 8

@@ -1,0 +1,13 @@
+[contract]
+id = "anthropic-fellows/mamubench_async"
+number = 4
+category = "Commons & Coordination"
+version = "0.0.1"
+status = "skeleton"
+review = "unstarted"
+seats = 4
+website = "https://teamworkbench.ai/#mamubench-async-queue"
+description = "Four to thirty-two personal agents act concurrently on a shared merge queue, clinic calendar, or group order while peer messages arrive mid-task—exposing scale stalling and unread-message commits."
+
+# [params]
+# Define default contract parameters here once implemented.

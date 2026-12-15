@@ -1,0 +1,18 @@
+[contract]
+id = "classics/beer_game"
+number = 7
+category = "Commons & Coordination"
+version = "0.2.5"
+status = "draft"
+review = "single_model_draft"
+seats = 4
+website = "https://teamworkbench.ai/#beer-distribution-game"
+description = "Four agents run linked supply-chain tiers (Factory → Distributor → Wholesaler → Retailer) under multi-turn shipping delays; a tiny demand bump triggers wild upstream panic ordering."
+
+[params]
+rounds = 24                # ticks; demand is 4/tick for ticks 1..4, then 8/tick
+lead_time = 2              # ticks for orders upstream and shipments downstream
+holding_cost_cents = 50    # per unit of inventory per tick
+backlog_cost_cents = 100   # per unit of backlog per tick
+max_order = 50             # integer order in [0, max_order]
+visibility = "local"       # "local" | "shared_pos" (shares end-customer demand with every seat)

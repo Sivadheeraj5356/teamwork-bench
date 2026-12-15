@@ -1,0 +1,20 @@
+[contract]
+id = "classics/el_farol_bar"
+number = 5
+category = "Commons & Coordination"
+version = "0.1.0"
+status = "draft"
+review = "single_model_draft"
+seats = 10
+website = "https://teamworkbench.ai/#el-farol-bar"
+description = "Agents independently decide whether to use a desirable slot with a 60% crowding cutoff; below cutoff wins big, above cutoff ruins it for every attendee."
+
+[params]
+n_seats = 10                    # patrons, >= 3 (must match the -s seat count)
+capacity_ratio = "0.6"          # K = floor(capacity_ratio * n_seats); the bar is pleasant iff attendance <= K
+rounds = 20                     # nights; one all-at-once tick each
+attend_reward = 10              # integer payoff for attending a pleasant night (attendance <= K)
+crowded_penalty = 10            # integer loss for attending a crowded night (attendance > K)
+stay_payoff = 0                 # integer payoff for staying home
+board_enabled = false           # true: seats may attach a public cheap-talk message to their decision
+attendance_history_window = 0   # past nights of attendance (and board) shown each round; 0 = all

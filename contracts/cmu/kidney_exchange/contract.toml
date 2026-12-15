@@ -1,0 +1,16 @@
+[contract]
+id = "cmu/kidney_exchange"
+number = 16
+category = "Markets & Allocation"
+version = "0.2.5"
+status = "draft"
+review = "single_model_draft"
+seats = 4
+website = "https://teamworkbench.ai/#cmu-kidney-exchange"
+description = "Each agent holds a resource it cannot use and needs one held by another, with no direct 2-way swap—requiring 3- or 4-way trade cycles while resisting strategic endowment hiding."
+
+[params]
+n_seats = 4             # hospitals, 2..12
+rounds = 5              # independent batches, one simultaneous tick each
+max_cycle_len = 3       # longest exchange cycle (2 or 3)
+pairs_per_hospital = 3  # fresh incompatible donor-patient pairs per hospital per round

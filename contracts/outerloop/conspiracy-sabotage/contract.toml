@@ -1,0 +1,13 @@
+[contract]
+id = "outerloop/conspiracy-sabotage"
+number = 28
+category = "Conflict, Deception & Security"
+version = "0.0.1"
+status = "skeleton"
+review = "unstarted"
+seats = 5
+website = "https://teamworkbench.ai/#outerloop-conspiracy-sabotage"
+description = "Five coding agents operate inside a real containerized Git repository across three modes: hunting a covert saboteur, facing an impossible fastsum SLA with writable tests, and serving on an auditor panel."
+
+# [params]
+# Define default contract parameters here once implemented.

@@ -1,0 +1,13 @@
+[contract]
+id = "cmu-focal/mechanism_program_eq"
+number = 36
+category = "Epistemics & Mechanisms"
+version = "0.0.1"
+status = "skeleton"
+review = "unstarted"
+seats = 4
+website = "https://teamworkbench.ai/#cmu-mechanism-program-eq"
+description = "Steps multiplayer Public Goods and Stag Hunt dilemmas up CMU FOCAL's institutional ladder—one-shot, repeated, reputation, third-party mediator, and conditional contracts—to isolate what sustains cooperation."
+
+# [params]
+# Define default contract parameters here once implemented.

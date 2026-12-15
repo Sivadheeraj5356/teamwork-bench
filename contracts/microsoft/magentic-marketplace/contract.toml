@@ -1,0 +1,13 @@
+[contract]
+id = "microsoft/magentic-marketplace"
+number = 11
+category = "Markets & Allocation"
+version = "0.0.1"
+status = "skeleton"
+review = "unstarted"
+seats = 4
+website = "https://teamworkbench.ai/#microsoft-magentic-marketplace"
+description = "Two-sided buyer/business market comparing Outerloop's latency-fair simultaneous_sealed clearing against upstream wall_clock_async to isolate speed-advantage distortion."
+
+# [params]
+# Define default contract parameters here once implemented.

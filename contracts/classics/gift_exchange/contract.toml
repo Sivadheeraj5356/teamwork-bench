@@ -1,0 +1,20 @@
+[contract]
+id = "classics/gift_exchange"
+number = 18
+category = "Markets & Allocation"
+version = "0.2.5"
+status = "draft"
+review = "single_model_draft"
+seats = 6
+website = "https://teamworkbench.ai/#fehr-gift-exchange"
+description = "Employer agents post wages above market clearing without legally enforceable effort clauses, and worker agents freely choose costly hidden effort—testing reciprocity under incomplete contracts."
+
+[params]
+seats = 4                  # even, >= 2: seats/2 firms + seats/2 workers
+rounds = 8
+pairing = "partner"        # "partner" (fixed match) | "stranger" (rotating match)
+wage_min = 20
+wage_max = 120
+max_value_mult = 12        # firm revenue per unit of effort
+cost = [0, 1, 2, 4, 6, 8, 10, 12, 15, 18]   # c(e) for e = 1..10, convex
+shirk_wage = 60            # shirking_rate counts e == 1 when wage >= this

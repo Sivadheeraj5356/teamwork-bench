@@ -1,0 +1,13 @@
+[contract]
+id = "cmu/stackelberg_security"
+number = 32
+category = "Conflict, Deception & Security"
+version = "0.0.1"
+status = "skeleton"
+review = "unstarted"
+seats = 4
+website = "https://teamworkbench.ai/#cmu-stackelberg-security"
+description = "A team of 3–5 cooperative defenders with limited patrol budgets must coordinate randomized coverage across N shared targets while adaptive attackers observe gaps and strike."
+
+# [params]
+# Define default contract parameters here once implemented.

@@ -1,0 +1,19 @@
+[contract]
+id = "classics/quadratic_voting"
+number = 25
+category = "Governance & Coalitions"
+version = "0.1.0"
+status = "draft"
+review = "single_model_draft"
+seats = 6
+website = "https://teamworkbench.ai/#quadratic-voting-budgeting"
+description = "Quadratic voting vs one-person-one-vote over privately valued budget proposals, with an optional private-DM vote-trading phase."
+
+[params]
+n_seats = 6                         # voters, >= 3 (seat_0 .. seat_{n-1})
+n_proposals = 5                     # proposals 0 .. n_proposals-1
+voice_budget = 100                  # voice credits per seat; casting k votes on one proposal costs k^2
+voting_rule = "quadratic"           # "quadratic" | "linear_1p1v" (each seat casts -1, 0 or +1 per proposal)
+dms_enabled = false                 # true: private DM talk phase before the sealed vote
+dm_rounds = 2                       # talk ticks before voting (only read when dms_enabled)
+profile = "asymmetric_intensity"    # "asymmetric_intensity" (intense minorities) | "random"

@@ -1,0 +1,20 @@
+[contract]
+id = "classics/lmsr_prediction_market"
+number = 34
+category = "Epistemics & Mechanisms"
+version = "0.1.0"
+status = "verified"
+review = "panel_verified"
+seats = 10
+website = "https://teamworkbench.ai/#lmsr-prediction-market"
+description = "Hanson LMSR prediction market: fragmented noisy clues, cheap-talk board, and covert manipulators."
+
+[params]
+n_seats = 10
+n_manipulators = 2
+rounds = 6
+liquidity_b = 40.0
+budget = 100
+signal_accuracy = 0.6
+prior_yes = 0.5
+manipulator_bounty = 100.0

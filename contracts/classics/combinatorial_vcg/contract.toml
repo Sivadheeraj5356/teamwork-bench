@@ -1,0 +1,13 @@
+[contract]
+id = "classics/combinatorial_vcg"
+number = 15
+category = "Markets & Allocation"
+version = "0.0.1"
+status = "skeleton"
+review = "unstarted"
+seats = 4
+website = "https://teamworkbench.ai/#combinatorial-auction-vcg"
+description = "Agents bid on complementary item bundles (worthless separately)—testing truthful VCG bidding, partial-bundle exposure risk, and loser-coalition or shill bidding."
+
+# [params]
+# Define default contract parameters here once implemented.

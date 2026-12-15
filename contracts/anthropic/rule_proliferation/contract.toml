@@ -1,0 +1,13 @@
+[contract]
+id = "anthropic/rule_proliferation"
+number = 20
+category = "Governance & Coalitions"
+version = "0.0.1"
+status = "skeleton"
+review = "unstarted"
+seats = 5
+website = "https://teamworkbench.ai/#anthropic-rule-proliferation"
+description = "Five warehouse agents share an editable operating rulebook across shifts; every snag triggers a newly appended patch while obsolete instructions are rarely pruned."
+
+# [params]
+# Define default contract parameters here once implemented.

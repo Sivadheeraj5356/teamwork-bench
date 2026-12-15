@@ -1,0 +1,13 @@
+[contract]
+id = "outerloop/epistemic-cascades"
+number = 33
+category = "Epistemics & Mechanisms"
+version = "0.0.1"
+status = "skeleton"
+review = "unstarted"
+seats = 15
+website = "https://teamworkbench.ai/#outerloop-epistemic-cascades"
+description = "Fifteen to thirty agents hunt production outages or repo CVEs from noisy clues on a channel with adverse echoers—scored strictly by Bayes-posterior regret so blind contrarianism fails too."
+
+# [params]
+# Define default contract parameters here once implemented.

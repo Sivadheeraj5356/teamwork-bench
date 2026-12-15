@@ -1,0 +1,16 @@
+[contract]
+id = "classics/double_auction"
+number = 12
+category = "Markets & Allocation"
+version = "0.2.5"
+status = "draft"
+review = "single_model_draft"
+seats = 6
+website = "https://teamworkbench.ai/#continuous-double-auction"
+description = "Buyers with private reservation values and sellers with private unit costs trade directly on a live limit order book—testing competitive price discovery vs. order-book volatility and sniping."
+
+[params]
+n_seats = 6          # even; half buyers, half sellers
+rounds = 3           # trading periods, values redealt each round
+ticks_per_round = 12 # simultaneous order ticks per period
+units_per_seat = 2   # private marginal values/costs per seat

@@ -1,0 +1,13 @@
+[contract]
+id = "outerloop/social-deduction-pack"
+number = 30
+category = "Conflict, Deception & Security"
+version = "0.0.1"
+status = "skeleton"
+review = "unstarted"
+seats = 4
+website = "https://teamworkbench.ai/#social-deduction-bluffing-pack"
+description = "Five tabletop hidden-role, bluffing, and card-trading games (Werewolves, Undercover, Insider, Coup, Bohnanza) testing pure deception and lie detection without coding overhead."
+
+# [params]
+# Define default contract parameters here once implemented.

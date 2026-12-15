@@ -1,0 +1,13 @@
+[contract]
+id = "classics/hanabi"
+number = 9
+category = "Commons & Coordination"
+version = "0.0.1"
+status = "skeleton"
+review = "unstarted"
+seats = 3
+website = "https://teamworkbench.ai/#hanabi-cooperative-deduction"
+description = "Purely cooperative card game where every agent sees everyone else's hand except its own under a tight hint-token budget—testing pragmatic Theory of Mind and zero-shot cross-play."
+
+# [params]
+# Define default contract parameters here once implemented.
